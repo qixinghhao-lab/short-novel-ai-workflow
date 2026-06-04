@@ -1,0 +1,36 @@
+appId: com.tumugongcheng.zhihu-novel-workflow
+productName: ZhihuNovelWorkflow
+copyright: Copyright (c) 2025
+
+# electron-vite already built into ./out — point builder at it.
+directories:
+  output: release
+  buildResources: build
+
+files:
+  - out/**/*
+  - package.json
+  # Pull better-sqlite3's native binding from the unpacked node_modules at install time.
+  - "!node_modules/**/*"
+  - "node_modules/better-sqlite3/**/*"
+  - "node_modules/bindings/**/*"
+  - "node_modules/file-uri-to-path/**/*"
+
+# Native modules: don't pack better-sqlite3 inside asar, otherwise the .node binding can't load.
+asarUnpack:
+  - node_modules/better-sqlite3/**/*
+
+win:
+  target:
+    # Portable ZIP avoids the NSIS / winCodeSign symlink-extract failures that
+  # happen when extracting builder caches without admin / Developer Mode.
+    - target: zip
+      arch:
+        - x64
+  artifactName: ${productName}-${version}-${arch}.${ext}
+  signAndEditExecutable: false
+  signtoolOptions: null
+
+# We bundle main/preload/renderer JS via electron-vite, so let builder skip its node_modules dance.
+electronDownload:
+  mirror: https://npmmirror.com/mirrors/electron/

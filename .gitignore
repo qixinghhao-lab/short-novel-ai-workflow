@@ -1,0 +1,14 @@
+node_modules
+out
+dist
+release
+.DS_Store
+*.log
+.vite
+.env
+.env.*
+*.local
+coverage
+*.sqlite
+*.sqlite3
+*.db
