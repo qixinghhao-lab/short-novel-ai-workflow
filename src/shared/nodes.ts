@@ -290,7 +290,7 @@ E. 字数偏差 ≤ ±25%（与 C5 的 ±35% 不同：C5 才是 CRITICAL，C5 �
 // Order, deps, and ids MUST NOT change after release without a migration —
 // node_runs / artifacts reference these ids.
 //
-// 详见：知乎短篇小说AI全流程 v4.0
+// 详见：短篇小说 AI 全流程 v4.0
 // 步骤 2「用户确认/修改」是每个节点的通用 revision，不单独建节点。
 // 共 12 个节点，编号 1, 3..13。
 // =============================================================================
@@ -331,7 +331,7 @@ export const NODE_DEFS: NodeDef[] = [
     kind: 'ai',
     deps: ['inspire'],
     hint: '按起 / 承转 / 合 三段，每段 300~500 字',
-    defaultPrompt: `你正在为一篇知乎短篇小说做三段式扩写。
+    defaultPrompt: `你正在为一篇中文短篇小说做三段式扩写。
 
 【全局规则】
 {{globalRules}}

@@ -10,7 +10,7 @@ export function getDb(): Database.Database {
   if (db) return db
   const dir = join(app.getPath('userData'), 'data')
   mkdirSync(dir, { recursive: true })
-  const file = join(dir, 'zhihu-novel.db')
+  const file = join(dir, 'short-novel-workflow.db')
   db = new Database(file)
   db.pragma('journal_mode = WAL')
   db.pragma('foreign_keys = ON')

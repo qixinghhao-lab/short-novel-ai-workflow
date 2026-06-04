@@ -33,7 +33,7 @@ export function TopBar({
 
   return (
     <nav className="topbar">
-      <div className="brand">知乎短篇小说工作流</div>
+      <div className="brand">短篇小说Ai工作流</div>
       <div className="tabs">
         <button
           className={tab === 'workspace' ? 'tab active' : 'tab'}

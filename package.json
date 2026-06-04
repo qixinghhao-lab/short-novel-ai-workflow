@@ -1,8 +1,8 @@
 {
-  "name": "zhihu-novel-workflow",
+  "name": "short-novel-ai-workflow",
   "version": "0.1.0",
   "private": false,
-  "description": "Local desktop workflow for AI-assisted Zhihu-style short novel writing.",
+  "description": "Local desktop workflow for AI-assisted short novel writing.",
   "license": "MIT",
   "main": "out/main/index.js",
   "scripts": {

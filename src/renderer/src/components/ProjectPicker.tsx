@@ -146,7 +146,7 @@ function CreateProjectForm({ providers, onCancel, onCreated }: CreateProps) {
   const [userIdea, setUserIdea] = useState('')
   const [targetWordCount, setTargetWordCount] = useState(8000)
   const [globalRules, setGlobalRules] = useState(
-    '平台：知乎短篇\n风格：克制、不爽文、人物声音明显、对话占比 ≥50%'
+    '平台：中文短篇\n风格：克制、不爽文、人物声音明显、对话占比 ≥50%'
   )
   const [providerId, setProviderId] = useState<number | null>(providers[0]?.id ?? null)
   const [error, setError] = useState<string | null>(null)

@@ -1,5 +1,5 @@
-appId: com.tumugongcheng.zhihu-novel-workflow
-productName: ZhihuNovelWorkflow
+appId: com.tumugongcheng.short-novel-ai-workflow
+productName: ShortNovelAIWorkflow
 copyright: Copyright (c) 2025
 
 # electron-vite already built into ./out — point builder at it.
